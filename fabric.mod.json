@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "himmellyrics",
+  "version": "0.2.0",
+  "name": "Himmel Lyrics",
+  "environment": "client",
+  "entrypoints": { "client": ["himmellyrics.HimmelLyrics"] },
+  "depends": { "minecraft": ">=26.4.1", "fabricloader": ">=0.20.1", "fabric-api": "*" }
+}
